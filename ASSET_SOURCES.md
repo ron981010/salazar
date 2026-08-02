@@ -19,7 +19,6 @@ Todos los recursos utilizados en la web fueron descargados del CDN público de
 | `portrait-2.jpg` | `8ec33f_746c0f5017cc4c61ba5d6669ed061a62~mv2.jpg` |
 | `portrait-3.jpg` | `8ec33f_213a86c6932f49d78205b406a4bcf09d~mv2.jpg` |
 | `portrait-4.jpg` | `8ec33f_222e16e78a794a49a1b1a17c0bc2beb8~mv2.jpg` |
-| `michael-history.jpg` | `8ec33f_5044c78fe05f4064b3d10678fcd1c18e~mv2.jpeg` |
 | `history-octavia.jpg` | `8ec33f_3564462f09634f3e95aa33b02e15847d~mv2.jpg` |
 | `history-piano.jpg` | `8ec33f_fb443a8891574f5c8cdddba37db5f6cf~mv2.jpeg` |
 
