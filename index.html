@@ -3,172 +3,225 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Michael Salazar Ensamble — música que convierte cada celebración en una historia inolvidable." />
+    <meta name="description" content="Michael Salazar Ensamble — música en vivo para bodas, ceremonias y celebraciones en Bolivia." />
+    <meta name="theme-color" content="#1f211d" />
     <title>Michael Salazar Ensamble | Música para historias inolvidables</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Roboto:wght@300;400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./src/style.css" />
   </head>
   <body>
+    <div class="loader" aria-hidden="true">
+      <div class="loader-mark"><img src="./assets/logo-original.jpg" alt="" /></div>
+      <div class="loader-line"><span></span></div>
+      <p>Preparando la música</p>
+    </div>
     <div class="page-noise" aria-hidden="true"></div>
+
     <header class="site-header" id="inicio">
       <a class="brand" href="#inicio" aria-label="Michael Salazar Ensamble, inicio">
-        <span class="brand-name">Michael Salazar</span>
-        <span class="brand-role">Ensamble musical</span>
+        <img src="./assets/logo-original.jpg" alt="Michael Salazar Ensamble" />
       </a>
-      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
-        <span></span><span></span>
-      </button>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
       <nav class="main-nav" aria-label="Navegación principal">
         <a href="#ensamble">El ensamble</a>
-        <a href="#experiencia">Experiencia</a>
+        <a href="#integrantes">Integrantes</a>
         <a href="#paquetes">Paquetes</a>
-        <a href="#contacto" class="nav-cta">Reservar fecha <span>↗</span></a>
+        <a href="#historia">Michael</a>
+        <a href="https://wa.me/59167476889?text=Hola%20Michael%2C%20quisiera%20consultar%20la%20disponibilidad%20del%20ensamble%20para%20mi%20evento." class="nav-cta" target="_blank" rel="noreferrer">Reservar fecha <span>↗</span></a>
       </nav>
     </header>
 
     <main>
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-photo" role="img" aria-label="Michael Salazar Ensamble durante una presentación"></div>
+        <div class="hero-photo" role="img" aria-label="Michael Salazar Ensamble interpretando música en una boda"></div>
         <div class="hero-overlay"></div>
         <div class="hero-copy">
-          <p class="eyebrow light">Música para momentos que perduran</p>
+          <p class="eyebrow light">Música en vivo · Cochabamba, Bolivia</p>
           <h1 id="hero-title">Tu historia<br /><em>merece</em> sonar así.</h1>
-          <p class="hero-intro">Cada nota, cada entrada y cada mirada: una banda sonora hecha a la medida de una celebración irrepetible.</p>
-          <a class="button button-light" href="#contacto">Conversemos sobre tu día <span>↓</span></a>
+          <p class="hero-intro">Cada celebración merece un recuerdo que perdure, y la música tiene el poder de convertirlo en algo verdaderamente inolvidable.</p>
+          <a class="button button-light" href="https://wa.me/59167476889?text=Hola%20Michael%2C%20quisiera%20consultar%20la%20disponibilidad%20del%20ensamble%20para%20mi%20evento." target="_blank" rel="noreferrer">Consultar disponibilidad <span>↗</span></a>
         </div>
-        <div class="hero-meta">
-          <span>La Paz · Bolivia</span>
-          <span>01 / 04</span>
-        </div>
-        <a class="scroll-cue" href="#ensamble" aria-label="Explorar el ensamble"><span></span> Descubrir</a>
+        <div class="hero-meta"><span>Bodas · Eventos · Celebraciones</span><span>Desde Bolivia</span></div>
+        <a class="scroll-cue" href="#ensamble" aria-label="Conocer el ensamble"><span></span> Descubrir</a>
       </section>
 
-      <section class="intro section-pad" id="ensamble">
-        <div class="intro-label">
-          <p class="eyebrow">01 — El ensamble</p>
-          <p class="intro-side">Elegancia que se escucha<br />y se ve.</p>
+      <section class="manifesto section-pad" id="ensamble">
+        <div class="manifesto-head reveal">
+          <p class="eyebrow">Música que acompaña lo que importa</p>
+          <h2>Hay momentos que solo<br />suceden <em>una vez.</em></h2>
         </div>
-        <div class="intro-copy reveal">
-          <h2>No solo interpretamos música.<br /><em>Creamos atmósferas.</em></h2>
-          <p>Somos un ensamble de músicos profesionales unidos por una misma idea: que la música en vivo puede transformar un instante en un recuerdo que acompañe toda la vida.</p>
-          <a class="text-link" href="#paquetes">Conoce nuestras propuestas <span>→</span></a>
+        <div class="manifesto-grid">
+          <figure class="manifesto-photo reveal"><img src="./assets/live-violin.jpg" alt="Violinista y flautista de Michael Salazar Ensamble en vivo" /></figure>
+          <div class="manifesto-copy reveal">
+            <p class="dropcap">Los votos matrimoniales son el mensaje más especial que puedes dedicar a tu pareja. Tus palabras sellan una promesa y nuestra música la envuelve con emoción.</p>
+            <p>Deja que la música le dé voz a lo que sienten sus corazones.</p>
+            <div class="manifesto-sign"><span>Michael Salazar</span><small>Piano &amp; dirección musical</small></div>
+          </div>
+          <figure class="manifesto-small reveal"><img src="./assets/live-michael.jpg" alt="Michael Salazar al piano durante una presentación" /></figure>
         </div>
       </section>
 
-      <section class="image-story" aria-label="La experiencia Michael Salazar">
-        <figure class="story-main reveal"><img src="./assets/gallery-1.jpg" alt="Músicos del ensamble en una ceremonia" /></figure>
-        <div class="story-statement reveal">
+      <section class="vow-story" aria-labelledby="vow-title">
+        <img src="./assets/live-piano.jpg" alt="Michael Salazar al piano durante una ceremonia" />
+        <div class="vow-shade"></div>
+        <div class="vow-copy reveal">
+          <p class="eyebrow light">Camila &amp; Daniel</p>
+          <h2 id="vow-title">Tu día especial,<br /><em>en cada nota.</em></h2>
+          <p>La música adecuada transforma tu boda en una experiencia inolvidable, infundiendo romance en el ambiente y sorprendiendo a tus invitados.</p>
+        </div>
+      </section>
+
+      <section class="members section-pad" id="integrantes">
+        <div class="members-head reveal">
+          <p class="eyebrow">El ensamble</p>
+          <h2>Quienes ponen música<br />a <em>la historia.</em></h2>
+          <p>Una formación de músicos profesionales con arreglos preparados para que cada interpretación mantenga la misma calidad, armonía y estilo.</p>
+        </div>
+        <div class="members-grid">
+          <figure class="member-card reveal">
+            <div class="member-image"><img src="./assets/portrait-1.jpg" alt="Michael Salazar, piano y dirección musical" /></div>
+            <figcaption><span>01</span><div><strong>Michael Salazar</strong><small>Piano &amp; dirección musical</small></div></figcaption>
+          </figure>
+          <figure class="member-card reveal">
+            <div class="member-image"><img src="./assets/portrait-3.jpg" alt="Violinista de Michael Salazar Ensamble" /></div>
+            <figcaption><span>02</span><div><strong>Cuerdas</strong><small>Violín &amp; viola</small></div></figcaption>
+          </figure>
+          <figure class="member-card reveal">
+            <div class="member-image"><img src="./assets/portrait-2.jpg" alt="Flautista de Michael Salazar Ensamble" /></div>
+            <figcaption><span>03</span><div><strong>Vientos</strong><small>Flauta traversa</small></div></figcaption>
+          </figure>
+          <figure class="member-card reveal">
+            <div class="member-image"><img src="./assets/portrait-4.jpg" alt="Violonchelista de Michael Salazar Ensamble" /></div>
+            <figcaption><span>04</span><div><strong>Cuerdas graves</strong><small>Violonchelo</small></div></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="image-sound">
+        <div class="image-sound-copy reveal">
           <p class="eyebrow">La imagen &amp; el sonido</p>
-          <blockquote>“La emoción está en los detalles: una interpretación impecable, una presencia que acompaña y una energía que se queda.”</blockquote>
-          <p>Desde nuestra presentación hasta cada arreglo, cuidamos lo que hace extraordinaria una experiencia musical.</p>
+          <h2>Cuidamos cada aspecto,<br />desde nuestra presencia<br />hasta <em>cada nota.</em></h2>
+          <p>Sabemos que los detalles importan, y la imagen también es parte de la experiencia. Nos apasiona brindar una experiencia musical impecable y visualmente armoniosa.</p>
         </div>
-        <figure class="story-detail reveal"><img src="./assets/portrait-1.jpg" alt="Detalle de una intérprete del ensamble" /></figure>
+        <div class="image-sound-visual reveal"><img src="./assets/live-flute.jpg" alt="Flautista del ensamble durante una boda" /></div>
       </section>
 
       <section class="service-strip" id="experiencia">
-        <div class="marquee" aria-hidden="true">
-          <div><span>ceremonias</span><i>✦</i><span>recepciones</span><i>✦</i><span>entradas inolvidables</span><i>✦</i><span>ceremonias</span><i>✦</i><span>recepciones</span><i>✦</i><span>entradas inolvidables</span><i>✦</i></div>
-        </div>
+        <div class="marquee" aria-hidden="true"><div><span>ceremonias</span><i>✦</i><span>recepciones</span><i>✦</i><span>entradas inolvidables</span><i>✦</i><span>eventos privados</span><i>✦</i><span>ceremonias</span><i>✦</i><span>recepciones</span><i>✦</i><span>entradas inolvidables</span><i>✦</i><span>eventos privados</span><i>✦</i></div></div>
       </section>
 
       <section class="packages section-pad" id="paquetes">
         <div class="section-heading reveal">
-          <div>
-            <p class="eyebrow">02 — Paquetes musicales</p>
-            <h2>Encuentra el sonido<br />de <em>tu celebración.</em></h2>
-          </div>
-          <p>Todos nuestros formatos incluyen sonido profesional y un repertorio cuidadosamente curado junto a ustedes.</p>
+          <div><p class="eyebrow">Paquetes musicales</p><h2>El formato ideal<br />para <em>tu celebración.</em></h2></div>
+          <p>Todos los paquetes incluyen sonido profesional y la posibilidad de elegir el repertorio musical según sus preferencias.</p>
         </div>
         <div class="package-grid">
           <article class="package-card reveal">
-            <p class="package-number">01</p>
-            <h3>Instrumental</h3>
-            <p class="package-price">Bs. 3.500</p>
-            <p class="package-time">Una hora de presentación</p>
-            <ul>
-              <li>Piano &amp; dirección musical</li>
-              <li>Violín · Viola · Flauta traversa</li>
-              <li>Violonchelo · Sonido profesional</li>
-            </ul>
-            <a href="#contacto" class="card-link">Solicitar propuesta <span>↗</span></a>
+            <p class="package-number">01</p><h3>Instrumental</h3><p class="package-price">Bs. 3.500</p><p class="package-time">Una hora de presentación</p>
+            <ul><li>Piano &amp; dirección musical</li><li>Violín · Viola · Flauta traversa</li><li>Violonchelo · Ingeniero de sonido</li></ul>
+            <a href="https://wa.me/59167476889?text=Hola%20Michael%2C%20me%20interesa%20el%20paquete%20Instrumental." target="_blank" rel="noreferrer" class="card-link">Consultar por WhatsApp <span>↗</span></a>
           </article>
           <article class="package-card featured reveal">
-            <p class="package-badge">El más elegido</p>
-            <p class="package-number">02</p>
-            <h3>Ensamble</h3>
-            <p class="package-price">Bs. 4.000</p>
-            <p class="package-time">Una hora de presentación</p>
-            <ul>
-              <li>Piano &amp; dirección musical</li>
-              <li>Cantante · Violín · Viola</li>
-              <li>Flauta · Violonchelo · Sonido profesional</li>
-            </ul>
+            <p class="package-badge">El más elegido</p><p class="package-number">02</p><h3>Ensamble</h3><p class="package-price">Bs. 4.000</p><p class="package-time">Una hora de presentación</p>
+            <ul><li>Piano &amp; dirección musical</li><li>Cantante · Violín · Viola</li><li>Flauta · Violonchelo · Ingeniero de sonido</li></ul>
             <p class="package-extra">+ Cantante adicional · Bs. 500</p>
-            <a href="#contacto" class="card-link">Solicitar propuesta <span>↗</span></a>
+            <a href="https://wa.me/59167476889?text=Hola%20Michael%2C%20me%20interesa%20el%20paquete%20Ensamble." target="_blank" rel="noreferrer" class="card-link">Consultar por WhatsApp <span>↗</span></a>
           </article>
           <article class="package-card reveal">
-            <p class="package-number">03</p>
-            <h3>Orquesta</h3>
-            <p class="package-price">Bs. 5.300</p>
-            <p class="package-time">Una hora de presentación</p>
-            <ul>
-              <li>Piano &amp; dirección musical</li>
-              <li>Dos cantantes · Cuerdas · Flauta</li>
-              <li>Percusión y sonido profesional</li>
-            </ul>
-            <a href="#contacto" class="card-link">Solicitar propuesta <span>↗</span></a>
+            <p class="package-number">03</p><h3>Orquesta</h3><p class="package-price">Bs. 5.300</p><p class="package-time">Una hora de presentación</p>
+            <ul><li>Piano &amp; dirección musical</li><li>Dos cantantes · Cuerdas · Flauta</li><li>Percusión y/o violín · Ingeniero de sonido</li></ul>
+            <a href="https://wa.me/59167476889?text=Hola%20Michael%2C%20me%20interesa%20el%20paquete%20Orquesta." target="_blank" rel="noreferrer" class="card-link">Consultar por WhatsApp <span>↗</span></a>
           </article>
         </div>
-        <p class="booking-note">Para confirmar una reserva se requiere un adelanto del 50% del total.</p>
+        <p class="booking-note">Para confirmar la reserva se requiere un adelanto del 50% del total.</p>
+      </section>
+
+      <section class="quality-note">
+        <p class="eyebrow">Presentación</p>
+        <blockquote class="reveal">“Nos gusta que cada presentación suene tan bien como la anterior.”</blockquote>
+        <p class="reveal">Contamos con arreglos musicales cuidadosamente preparados para cada instrumento establecido en los paquetes.</p>
       </section>
 
       <section class="sound-section">
-        <div class="sound-photo reveal"><img src="./assets/gallery-2.jpg" alt="El ensamble interpretando durante una celebración" /></div>
+        <div class="sound-photo reveal"><img src="./assets/gallery-2.jpg" alt="Michael Salazar Ensamble interpretando durante una celebración" /></div>
         <div class="sound-copy reveal">
-          <p class="eyebrow light">03 — Escúchanos</p>
-          <h2>Una emoción<br />con <em>tu nombre.</em></h2>
-          <p>Arreglos pensados para emocionar, desde clásicos que nunca se olvidan hasta las canciones que cuentan su historia.</p>
+          <p class="eyebrow light">Escúchanos</p>
+          <h2>Arreglos que hablan<br />por <em>ustedes.</em></h2>
+          <p>Un repertorio de música pop, romántica y covers actuales, preparado para sonar en perfecta armonía.</p>
           <div class="track-list">
-            <div class="track"><button aria-label="Reproducir So This Is Love">▶</button><span>So This Is Love</span><small>02:02</small></div>
-            <div class="track"><button aria-label="Reproducir Die With A Smile">▶</button><span>Die With A Smile</span><small>04:26</small></div>
+            <a class="track" href="https://www.youtube.com/@michaelsalazaroficial9692" target="_blank" rel="noreferrer"><span class="play">▶</span><span><b>So This Is Love</b><em>Arreglo Michael Salazar</em></span><small>02:02</small></a>
+            <a class="track" href="https://www.youtube.com/@michaelsalazaroficial9692" target="_blank" rel="noreferrer"><span class="play">▶</span><span><b>Die With A Smile</b><em>Arreglo Michael Salazar</em></span><small>04:26</small></a>
           </div>
-          <a class="button button-outline" href="https://www.youtube.com/@michaelsalazaroficial9692" target="_blank" rel="noreferrer">Escuchar más <span>↗</span></a>
+          <a class="button button-outline" href="https://www.youtube.com/@michaelsalazaroficial9692" target="_blank" rel="noreferrer">Ir a YouTube <span>↗</span></a>
         </div>
       </section>
 
       <section class="gallery-section section-pad">
-        <div class="gallery-head reveal">
-          <p class="eyebrow">Momentos que se vuelven eternos</p>
-          <h2>La banda sonora<br /><em>de tu historia.</em></h2>
-        </div>
-        <div class="editorial-gallery">
-          <figure class="gallery-a reveal"><img src="./assets/gallery-4.jpg" alt="El ensamble en presentación" /></figure>
-          <figure class="gallery-b reveal"><img src="./assets/portrait-2.jpg" alt="Músico de Michael Salazar Ensamble" /></figure>
-          <figure class="gallery-c reveal"><img src="./assets/gallery-3.jpg" alt="Detalle de una celebración musical" /></figure>
+        <div class="gallery-head reveal"><p class="eyebrow">La banda sonora de tu historia</p><h2>Así se ve la música<br /><em>cuando sucede.</em></h2></div>
+        <div class="live-gallery">
+          <figure class="live-wide reveal"><img src="./assets/gallery-4.jpg" alt="Michael Salazar Ensamble durante una ceremonia" /></figure>
+          <figure class="live-tall reveal"><img src="./assets/live-vocal.jpg" alt="Cantante de Michael Salazar Ensamble" /></figure>
+          <figure class="live-small reveal"><img src="./assets/live-michael.jpg" alt="Michael Salazar al piano" /></figure>
+          <figure class="live-landscape reveal"><img src="./assets/gallery-3.jpg" alt="El ensamble en vivo durante una boda" /></figure>
         </div>
       </section>
 
+      <section class="occasion-grid">
+        <article class="occasion occasion-dark reveal">
+          <p class="eyebrow light">Una entrada inolvidable</p>
+          <h2>El instante que todos<br /><em>recordarán.</em></h2>
+          <p>Tradicionalmente, la trompeta anuncia la llegada de la novia. Su sonido majestuoso transforma ese instante en algo digno de una película.</p>
+        </article>
+        <figure class="occasion-image reveal"><img src="./assets/live-vocal.jpg" alt="Presentación musical de Michael Salazar Ensamble" /></figure>
+        <figure class="occasion-image reveal"><img src="./assets/gallery-1.jpg" alt="Integrantes de Michael Salazar Ensamble" /></figure>
+        <article class="occasion reveal">
+          <p class="eyebrow">No solo bodas</p>
+          <h2>La música encuentra<br /><em>su escenario.</em></h2>
+          <p>También llevamos nuestra música a eventos corporativos, pasarelas de moda y celebraciones privadas. Nos adaptamos a cada ocasión con elegancia y versatilidad.</p>
+        </article>
+      </section>
+
+      <section class="history section-pad" id="historia">
+        <div class="history-portrait reveal"><img src="./assets/history-piano.jpg" alt="Michael Salazar interpretando el piano" /></div>
+        <div class="history-copy reveal">
+          <p class="eyebrow">Historia musical</p>
+          <h2>Michael<br /><em>Salazar.</em></h2>
+          <p>Pianista e Ingeniero Financiero, nacido en 1993 en Cochabamba. Comenzó a tocar el piano a los siete años y estudió en el Conservatorio de Música Man Césped con el maestro japonés Koichi Fujii.</p>
+          <p>Fue pianista solista de la Sinfónica de Cochabamba y desde 2010 trabaja como profesor, compositor y director de coros y orquestas.</p>
+          <div class="history-facts"><span>New York</span><span>Virginia</span><span>Washington DC</span><span>Bolivia</span></div>
+        </div>
+        <figure class="history-detail reveal"><img src="./assets/history-octavia.jpg" alt="Michael Salazar junto a músicos de Octavia" /><figcaption>Con músicos de Octavia · Bolivia</figcaption></figure>
+      </section>
+
       <section class="contact" id="contacto">
-        <div class="contact-photo"></div>
-        <div class="contact-layer"></div>
+        <div class="contact-photo"></div><div class="contact-layer"></div>
         <div class="contact-content reveal">
-          <p class="eyebrow light">04 — Reserva tu fecha</p>
+          <p class="eyebrow light">Reserva tu fecha</p>
           <h2>Hagamos que<br /><em>se sienta único.</em></h2>
-          <p>Cuéntanos qué están imaginando. Diseñaremos una experiencia musical que suene a ustedes.</p>
-          <a class="button button-light" href="https://www.instagram.com/michaelsalazaroficial" target="_blank" rel="noreferrer">Escríbenos por Instagram <span>↗</span></a>
+          <p>Escríbenos directamente por WhatsApp y cuéntanos la fecha, ciudad y tipo de celebración que están imaginando.</p>
+          <a class="button button-whatsapp" href="https://wa.me/59167476889?text=Hola%20Michael%2C%20quisiera%20consultar%20la%20disponibilidad%20del%20ensamble%20para%20mi%20evento." target="_blank" rel="noreferrer"><span class="wa-dot">●</span> WhatsApp · +591 67476889 <span>↗</span></a>
         </div>
         <div class="contact-bottom">
-          <span>Michael Salazar Ensamble</span>
-          <div><a href="https://www.instagram.com/michaelsalazaroficial" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.youtube.com/@michaelsalazaroficial9692" target="_blank" rel="noreferrer">YouTube</a><a href="https://www.tiktok.com/@michaelsalazaroficial" target="_blank" rel="noreferrer">TikTok</a></div>
+          <span>Cochabamba · Bolivia</span>
+          <div><a href="mailto:michaelsalazarq1207@gmail.com">Email</a><a href="https://www.instagram.com/michaelsalazaroficial" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.youtube.com/@michaelsalazaroficial9692" target="_blank" rel="noreferrer">YouTube</a><a href="https://www.tiktok.com/@michaelsalazaroficial" target="_blank" rel="noreferrer">TikTok</a></div>
         </div>
       </section>
     </main>
+
     <script>
       const header = document.querySelector('.site-header');
       const toggle = document.querySelector('.menu-toggle');
       const nav = document.querySelector('.main-nav');
+      const loader = document.querySelector('.loader');
+
+      window.addEventListener('load', () => {
+        window.setTimeout(() => {
+          loader.classList.add('is-hidden');
+          document.body.classList.add('is-ready');
+        }, 650);
+      });
 
       toggle.addEventListener('click', () => {
         const isOpen = header.classList.toggle('menu-open');
@@ -188,7 +241,7 @@
             observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.16 });
+      }, { threshold: 0.13 });
 
       document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
       window.addEventListener('scroll', () => header.classList.toggle('is-scrolled', window.scrollY > 24), { passive: true });
