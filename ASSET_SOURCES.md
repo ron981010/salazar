@@ -21,6 +21,8 @@ Todos los recursos utilizados en la web fueron descargados del CDN público de
 | `portrait-4.jpg` | `8ec33f_222e16e78a794a49a1b1a17c0bc2beb8~mv2.jpg` |
 | `history-octavia.jpg` | `8ec33f_3564462f09634f3e95aa33b02e15847d~mv2.jpg` |
 | `history-piano.jpg` | `8ec33f_fb443a8891574f5c8cdddba37db5f6cf~mv2.jpeg` |
+| `audio/so-this-is-love.mp3` | `8ec33f_8fd46f921e8e49928854f75ee2537f55-320.mp3` |
+| `audio/die-with-a-smile.mp3` | `8ec33f_2064deec7b2c44789fa705e078269eb7-320.mp3` |
 
 Los archivos que devolvieron `403`, estaban vacíos o no aportaban contenido se
 descartaron. Las fotografías conservadas se validaron como JPEG legibles y se
